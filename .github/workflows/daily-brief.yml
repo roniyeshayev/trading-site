@@ -1,0 +1,27 @@
+name: תדריך יומי לפני הפתיחה
+
+on:
+  schedule:
+    # 45 דקות לפני פתיחת NY: 12:45 UTC בשעון קיץ אמריקאי, 13:45 UTC בשעון חורף.
+    # שתי הריצות פועלות כל יום חול; הסקריפט שולח רק מזו שנופלת בחלון הנכון.
+    - cron: "45 12 * * 1-5"
+    - cron: "45 13 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "לשלוח עכשיו גם מחוץ לחלון הזמן"
+        type: boolean
+        default: true
+
+jobs:
+  brief:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: שליחת התדריך
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.force && '1' || '0' }}
+        run: python3 scripts/daily_brief.py
