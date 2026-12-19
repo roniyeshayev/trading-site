@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L.D.I AI — מחלקת הפקה ושיווק</title>
+<meta name="description" content="L.D.I AI — מחלקת הפקה ושיווק חיצונית מבוססת AI לחברות בינוניות וגדולות.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;900&family=Secular+One&family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0a14;
+  --bg2:#14101f;
+  --maroon:#4a1530;
+  --purple:#2a1d4a;
+  --text:#f4eff8;
+  --muted:#b9a9d0;
+  --line:rgba(255,255,255,.14);
+  --pink:#ff3d7f;
+  --orange:#ff8a3d;
+  --teal:#5fd6c0;
+  --teal-dark:#2fa894;
+  --yellow:#ffd43b;
+  --gold:#e8b04a;
+  --radius:999px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Heebo,Rubik,system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+
+/* ---------- announcement bar ---------- */
+.announce{background:linear-gradient(90deg,var(--orange),var(--pink));color:#1a0d14;font-family:Rubik;font-weight:700;font-size:clamp(12px,3.3vw,15px);padding:12px 12px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:12px;text-align:center}
+.announce .dot{width:10px;height:10px;border-radius:50%;background:#3a1a12;flex:none;animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}}
+
+/* ---------- nav ---------- */
+nav{position:sticky;top:0;z-index:20;background:rgba(11,10,20,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+.logo{display:flex;align-items:center;gap:14px;font-family:Rubik;font-weight:500;font-size:34px;letter-spacing:.5px;direction:ltr}
+.logo .sep{color:var(--pink);font-size:22px;vertical-align:middle;margin:0 2px}
+.avatar{width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffd9a8,var(--orange) 45%,var(--pink));display:grid;place-items:center;font-family:Secular One;font-size:22px;color:#1a0d14;box-shadow:0 0 0 3px rgba(255,255,255,.08)}
+.nav-links{display:flex;gap:28px;font-family:Rubik;font-weight:500;color:var(--muted)}
+.nav-links a:hover{color:var(--text)}
+nav .nav-cta{display:none}
+@media(min-width:860px){nav .nav-cta{display:inline-flex}}
+@media(max-width:859px){.nav-links{display:none}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:80px 0 70px;text-align:center;overflow:hidden;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 0%,rgba(255,61,127,.18),transparent 70%),
+    linear-gradient(180deg,var(--maroon) 0%,#2b1230 45%,var(--purple) 100%)}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:56px 56px;mask-image:radial-gradient(ellipse at center,#000 40%,transparent 85%)}
+.hero > *{position:relative}
+.badge{display:inline-flex;align-items:center;gap:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);border-radius:var(--radius);padding:14px 22px;font-family:Rubik;font-weight:700;font-size:clamp(14px,3.5vw,19px);white-space:nowrap}
+.badge .dot{width:12px;height:12px;border-radius:50%;background:var(--pink);box-shadow:0 0 12px var(--pink);animation:pulse 1.8s infinite}
+.lead-q{margin:44px auto 0;max-width:620px;color:var(--muted);font-family:Rubik;font-weight:500;font-size:clamp(22px,5.4vw,32px);line-height:1.5}
+
+.big{margin-top:40px;line-height:.95}
+.big .l1{display:block;font-family:"Secular One",Rubik;font-size:clamp(80px,21vw,170px);white-space:nowrap;color:var(--teal);
+  -webkit-text-stroke:3px var(--teal-dark);
+  text-shadow:-5px 5px 0 var(--orange),-10px 10px 0 var(--gold),-14px 14px 0 rgba(255,61,127,.55);
+  transform:rotate(-2deg);animation:float 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:rotate(-2deg) translateY(0)}50%{transform:rotate(-2deg) translateY(-6px)}}
+.big .l2{display:block;margin-top:10px;font-family:Rubik;font-weight:900;font-size:clamp(64px,17vw,140px);white-space:nowrap;color:transparent;-webkit-text-stroke:3px #f3e9e9;letter-spacing:1px}
+.sub{margin-top:26px;font-family:Rubik;font-weight:900;font-size:clamp(24px,6.6vw,54px);display:flex;flex-wrap:nowrap;white-space:nowrap;align-items:center;justify-content:center;gap:10px}
+.tag{background:var(--yellow);color:#111;padding:4px 18px;border-radius:12px;transform:rotate(-3deg);display:inline-block;box-shadow:0 8px 30px rgba(255,212,59,.25)}
+
+.flow{margin:56px auto 0;max-width:760px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px 14px}
+.chip{border:1px solid var(--line);border-radius:var(--radius);padding:18px 32px;font-family:Rubik;font-weight:700;font-size:clamp(18px,4.4vw,24px);color:#e7ddf3;background:rgba(255,255,255,.02)}
+.chip.hot{background:var(--yellow);color:#111;border-color:transparent;box-shadow:0 0 40px rgba(255,212,59,.45);animation:glow 2.4s ease-in-out infinite}
+@keyframes glow{0%,100%{box-shadow:0 0 28px rgba(255,212,59,.35)}50%{box-shadow:0 0 52px rgba(255,212,59,.65)}}
+.arrow{color:var(--muted);font-size:24px}
+.intro{margin:56px auto 0;max-width:720px;color:var(--muted);font-size:clamp(19px,4.6vw,24px)}
+.intro b{color:var(--text)}
+.hero-ctas{margin-top:36px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:var(--radius);padding:16px 30px;font-family:Rubik;font-weight:700;font-size:18px;transition:transform .15s,box-shadow .15s;cursor:pointer;border:0}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(90deg,var(--orange),var(--pink));color:#1a0d14;box-shadow:0 10px 30px rgba(255,61,127,.35)}
+.btn-ghost{border:1px solid var(--line);color:var(--text);background:rgba(255,255,255,.04)}
+
+/* ---------- sections ---------- */
+section{padding:90px 0}
+.eyebrow{display:inline-block;font-family:Rubik;font-weight:700;color:var(--pink);letter-spacing:.5px;margin-bottom:12px}
+h2{font-family:Rubik;font-weight:900;font-size:clamp(32px,7vw,52px);line-height:1.15;margin-bottom:18px}
+h2 .hl{color:var(--teal)}
+.sec-lead{color:var(--muted);font-size:20px;max-width:640px}
+.center{text-align:center}.center .sec-lead{margin:0 auto}
+
+.grid{display:grid;gap:20px;margin-top:48px}
+@media(min-width:760px){.grid.c3{grid-template-columns:repeat(3,1fr)}.grid.c2{grid-template-columns:repeat(2,1fr)}.grid.c4{grid-template-columns:repeat(4,1fr)}}
+.card{background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:24px;padding:30px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:rgba(255,61,127,.5)}
+.card .ic{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;font-size:28px;margin-bottom:18px;background:rgba(95,214,192,.12)}
+.card h3{font-family:Rubik;font-weight:700;font-size:23px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:17px}
+
+.steps .card{position:relative;padding-top:56px}
+.num{position:absolute;top:-22px;right:26px;width:52px;height:52px;border-radius:50%;background:var(--yellow);color:#111;font-family:"Secular One";font-size:24px;display:grid;place-items:center;box-shadow:0 0 30px rgba(255,212,59,.4)}
+
+.stats{background:linear-gradient(180deg,var(--bg2),var(--bg))}
+.stat{text-align:center;padding:26px}
+.stat .n{font-family:"Secular One";font-size:clamp(44px,9vw,64px);color:var(--teal);text-shadow:-3px 3px 0 var(--orange)}
+.stat .t{color:var(--muted);font-size:17px}
+
+.agent{background:radial-gradient(ellipse at 20% 50%,rgba(255,212,59,.10),transparent 60%),var(--bg)}
+.agent-box{display:grid;gap:40px;align-items:center}
+@media(min-width:860px){.agent-box{grid-template-columns:1.1fr 1fr}}
+.chat{background:#151225;border:1px solid var(--line);border-radius:28px;padding:22px;display:flex;flex-direction:column;gap:12px;max-width:440px;margin:0 auto;width:100%}
+.msg{max-width:82%;padding:12px 16px;border-radius:18px;font-size:16px;opacity:0;transform:translateY(8px);animation:in .5s forwards}
+.msg.bot{background:rgba(95,214,192,.14);align-self:flex-start;border-bottom-left-radius:6px}
+.msg.me{background:rgba(255,255,255,.08);align-self:flex-end;border-bottom-right-radius:6px}
+.msg.ok{background:var(--yellow);color:#111;font-weight:700;align-self:flex-start}
+.msg:nth-child(2){animation-delay:.6s}.msg:nth-child(3){animation-delay:1.2s}.msg:nth-child(4){animation-delay:1.8s}.msg:nth-child(5){animation-delay:2.4s}
+@keyframes in{to{opacity:1;transform:none}}
+.checks{list-style:none;margin-top:24px;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;font-size:19px}
+.checks li::before{content:"✓";color:var(--teal);font-weight:900}
+
+.faq details{border:1px solid var(--line);border-radius:18px;padding:20px 24px;margin-top:14px;background:rgba(255,255,255,.02)}
+.faq summary{cursor:pointer;font-family:Rubik;font-weight:700;font-size:20px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";color:var(--pink);font-size:26px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--muted);margin-top:12px;font-size:17px}
+
+.cta{background:linear-gradient(135deg,var(--maroon),var(--purple));border-radius:32px;padding:56px 28px;text-align:center;position:relative;overflow:hidden}
+.cta::after{content:"";position:absolute;inset:auto -20% -60% -20%;height:120%;background:radial-gradient(circle,rgba(255,61,127,.25),transparent 60%);pointer-events:none}
+.cta > *{position:relative;z-index:1}
+form{margin:32px auto 0;max-width:520px;display:grid;gap:14px}
+input,select{width:100%;padding:16px 20px;border-radius:16px;border:1px solid var(--line);background:rgba(0,0,0,.25);color:var(--text);font:inherit;font-size:17px}
+input::placeholder{color:#9a8db3}
+input:focus,select:focus{outline:2px solid var(--pink);outline-offset:1px}
+.form-ok{display:none;margin-top:18px;font-family:Rubik;font-weight:700;color:var(--yellow)}
+
+footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.msg{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<div class="announce"><span class="dot"></span><span>מקבלים מועמדויות לרבעון הקרוב · מספר המקומות מוגבל</span></div>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo" aria-label="L.D.I AI"><span class="avatar">LDI</span><span>L<span class="sep">•</span>D<span class="sep">•</span>I&nbsp;AI</span></a>
+    <div class="nav-links">
+      <a href="#services">שירותים</a><a href="#process">תהליך</a><a href="#agent">סוכן וירטואלי</a><a href="#faq">שאלות</a>
+    </div>
+    <a href="#contact" class="btn btn-primary nav-cta">לשיחת היכרות</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="badge"><span class="dot"></span>מחלקת הפקה ושיווק לחברות בינוניות וגדולות</div>
+    <p class="lead-q">מה אם מחר בבוקר צוות המכירות שלך יפתח את היומן, והוא כבר מלא?</p>
+    <h1 class="big"><span class="l1">יומן מלא</span><span class="l2">בפגישות.</span></h1>
+    <div class="sub"><span>ושיווק שרץ על</span><span class="tag">טייס אוטומטי.</span></div>
+
+    <div class="flow" aria-label="התהליך">
+      <span class="chip">רעיונות</span><span class="arrow">←</span>
+      <span class="chip">הפקה</span><span class="arrow">←</span>
+      <span class="chip">שיווק</span><span class="arrow">←</span>
+      <span class="chip hot">סוכן וירטואלי</span><span class="arrow">←</span>
+      <span class="chip">פגישות ביומן</span>
+    </div>
+
+    <p class="intro"><b>L.D.I AI</b> היא מחלקת ההפקה והשיווק החיצונית של חברות שרוצות להוביל בשוק שלהן. אנחנו מחברים תוכן שנוצר עם AI, קמפיינים ממומנים וסוכן וירטואלי שעונה לכל ליד תוך שניות, כדי שהצוות שלך יגיע רק לפגישות עם לקוחות רלוונטיים.</p>
+    <div class="hero-ctas">
+      <a href="#contact" class="btn btn-primary">אני רוצה יומן מלא ←</a>
+      <a href="#process" class="btn btn-ghost">איך זה עובד?</a>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap center">
+    <span class="eyebrow reveal">מה אנחנו עושים</span>
+    <h2 class="reveal">מחלקה שלמה, <span class="hl">בלי לגייס אף עובד</span></h2>
+    <p class="sec-lead reveal">כל מה שצריך כדי להפוך תשומת לב לפגישות. תחת קורת גג אחת, עם מנהל לקוח אחד.</p>
+    <div class="grid c3">
+      <div class="card reveal"><div class="ic">💡</div><h3>אסטרטגיה ורעיונות</h3><p>מחקר שוק, מסרים וזוויות שיווקיות שעובדים על קהל היעד שלך. לא תוכן לשם תוכן.</p></div>
+      <div class="card reveal"><div class="ic">🎬</div><h3>הפקת תוכן עם AI</h3><p>סרטונים, ויזואלים וקריאייטיב לרשתות במהירות ובהיקף שסטודיו רגיל לא יכול לספק.</p></div>
+      <div class="card reveal"><div class="ic">📈</div><h3>קמפיינים ממומנים</h3><p>מטא, גוגל, טיקטוק ולינקדאין. אופטימיזציה יומית לעלות לפגישה, לא לעלות לקליק.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="process" class="stats">
+  <div class="wrap center">
+    <span class="eyebrow reveal">התהליך</span>
+    <h2 class="reveal">מרעיון <span class="hl">לפגישה ביומן</span> ב-4 שלבים</h2>
+    <div class="grid c4 steps" style="margin-top:64px">
+      <div class="card reveal"><span class="num">1</span><h3>רעיונות</h3><p>אפיון קהל, הצעה ומסרים מנצחים.</p></div>
+      <div class="card reveal"><span class="num">2</span><h3>הפקה</h3><p>תוכן וקריאייטיב שעוצרים את הגלילה.</p></div>
+      <div class="card reveal"><span class="num">3</span><h3>שיווק</h3><p>הפצה ממומנת ואורגנית בכל הערוצים.</p></div>
+      <div class="card reveal"><span class="num">4</span><h3>סוכן וירטואלי</h3><p>מסנן לידים 24/7 וקובע פגישות ביומן.</p></div>
+    </div>
+    <div class="grid c3" style="margin-top:56px">
+      <div class="stat reveal"><div class="n">24/7</div><div class="t">מענה לכל ליד</div></div>
+      <div class="stat reveal"><div class="n">60ש׳</div><div class="t">זמן תגובה מקסימלי</div></div>
+      <div class="stat reveal"><div class="n">0</div><div class="t">לידים שנופלים בין הכיסאות</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="agent" class="agent">
+  <div class="wrap agent-box">
+    <div class="reveal">
+      <span class="eyebrow">הסוכן הווירטואלי</span>
+      <h2>הנציג שלך <span class="hl">אף פעם לא ישן</span></h2>
+      <p class="sec-lead">כל ליד שנכנס מקבל מענה מיידי בוואטסאפ, באתר או במייל. הסוכן עונה על שאלות, מסנן את מי שלא רלוונטי וקובע פגישה ישירות ביומן של איש המכירות.</p>
+      <ul class="checks">
+        <li>מחובר ליומן ול-CRM שלך</li>
+        <li>מדבר בשפה ובטון של המותג</li>
+        <li>מעביר לאדם אמיתי ברגע הנכון</li>
+      </ul>
+    </div>
+    <div class="chat reveal" aria-label="דוגמת שיחה">
+      <div class="msg bot">היי! ראיתי שהשארת פרטים. רוצה לשמוע איך נמלא לך את היומן? 🙂</div>
+      <div class="msg me">כן, יש לנו צוות של 6 אנשי מכירות</div>
+      <div class="msg bot">מעולה. כמה פגישות בשבוע כל אחד עושה היום?</div>
+      <div class="msg me">בערך 5</div>
+      <div class="msg ok">קבעתי לך שיחת אסטרטגיה ליום שלישי ב-10:00 ✅</div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="wrap" style="max-width:800px">
+    <div class="center"><span class="eyebrow reveal">שאלות נפוצות</span><h2 class="reveal">לפני שמתחילים</h2></div>
+    <details class="reveal"><summary>למי השירות מתאים?</summary><p>לחברות בינוניות וגדולות עם צוות מכירות, שרוצות יותר פגישות איכותיות בלי להגדיל את מחלקת השיווק.</p></details>
+    <details class="reveal"><summary>תוך כמה זמן רואים תוצאות?</summary><p>הקמפיינים והסוכן עולים לאוויר בדרך כלל תוך 2–3 שבועות, ומשם מבצעים אופטימיזציה שבועית.</p></details>
+    <details class="reveal"><summary>צריך להחליף את המערכות שלנו?</summary><p>לא. הסוכן מתחבר ליומן, ל-CRM ולערוצים הקיימים שלכם.</p></details>
+    <details class="reveal"><summary>למה המקומות מוגבלים?</summary><p>אנחנו עובדים עם מספר מצומצם של לקוחות בכל רבעון, כדי לתת לכל אחד מהם את מלוא תשומת הלב.</p></details>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="cta reveal">
+      <h2>מוכנים ל<span class="hl">יומן מלא</span>?</h2>
+      <p class="sec-lead" style="margin:0 auto">השאירו פרטים ונחזור אליכם לשיחת היכרות קצרה. אולי זה יהיה הסוכן שלנו 😉</p>
+      <form id="lead">
+        <input name="name" placeholder="שם מלא" required autocomplete="name">
+        <input name="company" placeholder="שם החברה" required autocomplete="organization">
+        <input name="phone" type="tel" placeholder="טלפון" required autocomplete="tel" dir="rtl">
+        <select name="team" required>
+          <option value="">גודל צוות המכירות</option><option>1–5</option><option>6–20</option><option>21+</option>
+        </select>
+        <button class="btn btn-primary" type="submit" style="justify-content:center">אני רוצה יומן מלא ←</button>
+      </form>
+      <p class="form-ok" id="ok">תודה! נחזור אליך בהקדם 🙌</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="logo" style="font-size:22px"><span>L<span class="sep">•</span>D<span class="sep">•</span>I&nbsp;AI</span></span>
+    <span>© <span id="y"></span> L.D.I AI · כל הזכויות שמורות</span>
+  </div>
+</footer>
+
+<script>
+document.getElementById('y').textContent = new Date().getFullYear();
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { threshold: .15 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+document.getElementById('lead').addEventListener('submit', e => {
+  e.preventDefault();
+  // TODO: לחבר ל-CRM / וואטסאפ / Supabase
+  e.target.style.display = 'none';
+  document.getElementById('ok').style.display = 'block';
+});
+</script>
+</body>
+</html>
